@@ -1,0 +1,27 @@
+﻿@page
+@model SignUpInRazorPages.Pages.LogInModel
+
+@if (Model.Message != null)
+{
+    <p class="alert alert-success">
+        @Model.Message
+    </p>
+}
+
+<form method="post">
+    <div class="mb-3">
+        <label class="form-label" asp-for="UserName">Имя пользователя:</label>
+        <input class="form-control" asp-for="UserName" />
+        <span class="text-danger" asp-validation-for="UserName"></span>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label" asp-for="Password">Пароль:</label>
+        <input class="form-control" asp-for="Password" />
+        <span class="text-danger" asp-validation-for="Password"></span>
+    </div>
+
+    <div class="mb-3">
+        <button class="btn btn-primary">Войти</button>
+    </div>
+</form>
